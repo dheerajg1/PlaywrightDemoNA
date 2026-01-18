@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                // modern JS features
+    "module": "NodeNext",              // aligns with Node.js ESM
+    "moduleResolution": "NodeNext",    // resolves imports correctly
+    "verbatimModuleSyntax": true,      // keeps your imports/exports as-is
+    "strict": true,
+    "jsx": "react-jsx",
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "skipLibCheck": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "playwrightdemona",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.5",
+    "typescript": "^5.9.3"
+  }
+}
